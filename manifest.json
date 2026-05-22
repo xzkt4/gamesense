@@ -1,0 +1,26 @@
+{
+    "name": "GameSense",
+    "short_name": "GameSense",
+    "description": "GameSense — новости, обзоры и бесплатные игры в одном месте",
+    "lang": "ru",
+    "start_url": "/index.html",
+    "display": "standalone",
+    "background_color": "#18181b",
+    "theme_color": "#4ADE80",
+    "orientation": "portrait-primary",
+    "scope": "/",
+    "icons": [
+        {
+            "src": "icons/icon.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "icons/icon.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}

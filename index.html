@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameSense</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4ADE80">
+</head>
+<body>
+
+    <header class="header">
+    <div class="container">
+        <a href="#" class="logo1">
+            <img src="icons/icon.png" alt="GameSense" class="logo-img">
+            <span>GameSense</span>
+        </a>
+
+        <nav class="nav">
+            <a href="#hero">Главная</a>
+            <a href="#news">Новости</a>
+            <a href="#popular">Популярное</a>
+            <a href="#category">Категории</a>
+        </nav>
+        <button class="theme-toggle" id="themeToggle">🌙</button>
+    </div>
+</header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h2>Здесь начинается<br>твоя игровая жизнь</h2>
+            <p>Новости, обзоры и всё интересное из мира игр</p>
+            <a href="#news" class="btn btn-hero">Читать новости</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">Почему GameSense</h2>
+            <div class="advantages">
+                <div class="advantage-card">
+                    <span class="advantage-icon">🎮</span>
+                    <strong>Свежие новости</strong>
+                    <p>Обновляемся каждый день</p>
+                </div>
+                <div class="advantage-card">
+                    <span class="advantage-icon">⭐</span>
+                    <strong>Честные обзоры</strong>
+                    <p>Без рекламных предвзятостей</p>
+                </div>
+                <div class="advantage-card">
+                    <span class="advantage-icon">🔍</span>
+                    <strong>Удобный поиск</strong>
+                    <p>Находи игры по жанру</p>
+                </div>
+                <div class="advantage-card">
+                    <span class="advantage-icon">🌐</span>
+                    <strong>Бесплатно</strong>
+                    <p>Без подписок и скрытых платежей</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="news" class="bg-dark">
+        <div class="container">
+            <h2 class="section-title">Последние новости</h2>
+            <div class="news-grid" id="newsContainer"></div>
+        </div>
+    </section>
+
+    <section id="popular">
+        <div class="container">
+            <h2 class="section-title">Популярные игры</h2>
+            <div class="games-grid" id="popularContainer"></div>
+            <button id="loadMorePopular" class="load-more">Загрузить ещё</button>
+        </div>
+    </section>
+
+    <section id="category" class="bg-dark">
+        <div class="container">
+            <h2 class="section-title">Игры по категории</h2>
+            <div class="category-select">
+                <select id="categorySelect">
+                    <option value="">Выберите категорию</option>
+                </select>
+            </div>
+            <div class="games-grid" id="categoryContainer"></div>
+            <button id="loadMoreCategory" class="load-more" style="display:none">Загрузить ещё</button>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-dark">
+        <div class="container">
+            <h2 class="section-title">Связаться с нами</h2>
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Имя" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Сообщение..." rows="5" required></textarea>
+                <button type="submit" class="btn">Отправить</button>
+                <p class="form-success" id="formSuccess">✅ Сообщение отправлено!</p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-logo">GameSense</p>
+            <p>© 2026 GameSense. Все права защищены.</p>
+            <p>Email: info@gamesense.com</a></p>
+        </div>
+    </footer>
+
+<div id="gameModal" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+        <button class="close-btn" aria-label="Закрыть">×</button>
+        <img id="modalImage" src="" alt="">
+        <h2 id="modalTitle"></h2>
+        <p id="modalGenre" class="modal-genre"></p>
+        <p id="modalPlatform" class="modal-platform"></p>
+        <p id="modalDescription"></p>
+        <div class="rating">
+            <span id="modalStars">★★★★☆</span>
+            <span id="modalRatingText">(4.5)</span>
+        </div>
+        <a id="modalLink" href="#" target="_blank" rel="noopener" class="btn">Играть бесплатно</a>
+    </div>
+</div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
